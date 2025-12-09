@@ -14,17 +14,17 @@ $height /= 100;
 $category = "";
 $BMI = $weight / ($height * $height);
 
-if(BMI < 18.5){
+if($BMI < 18.5){
     $category = "Under Healthy Weight"; 
-} elseif (BMI > 18.5 && BMI <25) {
+} elseif ($BMI > 18.5 && $BMI <25) {
     $category = "Healthy Weight"; 
-} elseif(BMI>24.9 && BMI< 30 ){
+} elseif($BMI>24.9 && $BMI< 30 ){
     $category = "Overweight";
-} elseif(BMI >29.9 && BMI < 35){
+} elseif($BMI >29.9 && $BMI < 35){
     $category = "Obese I ";
-} elseif(BMI>34.9 && BMI < 40){
+} elseif($BMI>34.9 && $BMI < 40){
     $category = "Obese II";
-} elseif(BMI>=40){
+} elseif($BMI>=40){
     $category = "Obese III";
 }
 ?>

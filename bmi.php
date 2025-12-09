@@ -31,7 +31,7 @@ if($_SERVER["REQUEST_METHOD"]==="POST"){
     
 
 <div class = "container">
-    <form input = "post" action = "report.php">
+    <form method = "post" action = "report.php">
         <div class = "field">
             <label> Full Name: </label>
             <br>
